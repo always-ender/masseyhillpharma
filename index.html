@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Massey Hill Pharmacy</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 38 38'%3E%3Cdefs%3E%3CclipPath id='LC'%3E%3Crect width='38' height='38' rx='11'/%3E%3C/clipPath%3E%3C/defs%3E%3Cg clip-path='url(%23LC)'%3E%3Crect width='38' height='38' fill='%23173b2c'/%3E%3Cpath d='M-2 30C8 18 30 18 40 30V40H-2z' fill='%238fd1b0'/%3E%3C/g%3E%3Crect x='17' y='5.5' width='4' height='13' rx='1.2' fill='%23fff'/%3E%3Crect x='12.5' y='10' width='13' height='4' rx='1.2' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 48 48' xmlns='http://www.w3.org/2000/svg'%3E%3Cg%3E%3Cpath d='M27.5 19.5 38.6 6.8' stroke='%231d5c40' stroke-width='3.6' stroke-linecap='round'/%3E%3Ccircle cx='39.4' cy='5.9' r='3' fill='%231d5c40'/%3E%3C/g%3E%3Cg fill='%231d5c40'%3E%3Cpath d='M5 17.5h38a1.5 1.5 0 0 1 1.5 1.5v1.2a1.5 1.5 0 0 1-1.5 1.5h-.6C41.3 31.2 34 36.5 24 36.5S6.7 31.2 5.6 21.7H5a1.5 1.5 0 0 1-1.5-1.5V19A1.5 1.5 0 0 1 5 17.5z'/%3E%3Crect x='19' y='36' width='10' height='3'/%3E%3Crect x='11.5' y='38.8' width='25' height='3.4' rx='1.5'/%3E%3Cg fill='none' stroke='%23fff' stroke-width='2.3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M19.4 31.4V22.6h4.4a2.6 2.6 0 0 1 0 5.2h-4.4'/%3E%3Cpath d='M22.6 27.8l6.6 5.4'/%3E%3Cpath d='M29.4 28.2l-4.6 5'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E">
 <link rel="apple-touch-icon" href="https://masseyhillpharmacy.health/img/apple-touch-icon.png">
 <meta name="claude:search" content="A clean, minimal website for an independent neighborhood pharmacy in Fayetteville, North Carolina. Visitors can request a refill, transfer a prescription, browse services like blister packaging and delivery, and find hours and directions. It looks like a modern healthcare landing page with soft green tones and large lifestyle photos.">
 <meta name="description" content="Massey Hill Pharmacy is an independent pharmacy at 1072 Southern Ave, Fayetteville, NC. Refills, prescription transfers, blister packaging, free delivery and more.">
@@ -85,7 +85,7 @@ header .sm{display:none}@media(max-width:560px){header .btn{padding:0 18px;min-h
 .hero h1{white-space:nowrap;font-size:clamp(40px,6vw,84px);line-height:1;letter-spacing:-.035em;margin:22px 0 18px}
 .hero p.brand{display:inline-flex;align-items:center;gap:14px;font-weight:600;font-size:clamp(19px,1.8vw,24px);margin:0;letter-spacing:-.01em}
 .hero p.brand em{font-style:normal;font-weight:500;color:#8fd1b0}
-.hero p.brand svg{flex:none;border-radius:12px;box-shadow:0 0 0 1.5px rgba(255,255,255,.25)}
+.hero p.brand svg{flex:none}
 .hero .now{display:inline-flex;align-items:center;font-size:15px;color:#d7e6dd;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);padding:6px 14px;border-radius:999px;margin:0 0 30px;backdrop-filter:blur(6px)}
 .hero .now.hol{color:#fff;text-decoration:none}.hero .now.hol[hidden]{display:none}.holn{margin:-6px 0 22px;font-size:14px;color:var(--mut,#5b6b63);line-height:1.5}.holn[hidden]{display:none}.holn b{color:inherit;font-weight:600}
 .hero .pills{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 30px}.hero .pills .now{margin:0}footer .rate{display:inline-flex;align-items:center;color:#fff;font-weight:500;border:1px solid #3f6e58;border-radius:999px;padding:8px 16px}footer .rate:hover{border-color:#8fd1b0}.star{color:var(--accent);margin-right:6px}
@@ -94,12 +94,12 @@ header .sm{display:none}@media(max-width:560px){header .btn{padding:0 18px;min-h
 .hero .btn.sec{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}.hero .btn.sec:hover{border-color:#fff}
 .hero .wrap>*{animation:up .8s cubic-bezier(.2,.7,.2,1) both}
 .hero .wrap>:nth-child(2){animation-delay:.1s}.hero .wrap>:nth-child(3){animation-delay:.2s}.hero .wrap>:nth-child(4){animation-delay:.3s}.hero .wrap>:nth-child(5){animation-delay:.4s}
-.brand .hill{animation:rise 1s .3s cubic-bezier(.2,.7,.2,1) both}
-.brand .x{transform-origin:19px 12px;animation:pop .6s .7s cubic-bezier(.3,1.6,.5,1) both}
+.brand .bw{animation:rise 1s .3s cubic-bezier(.2,.7,.2,1) both}
+.brand .pe{transform-origin:27px 20px;animation:tilt .8s .6s cubic-bezier(.3,1.5,.5,1) both}
 @keyframes up{from{opacity:0;transform:translateY(16px)}}
 @keyframes zoom{from{transform:scale(1.08)}}
 @keyframes rise{from{transform:translateY(12px)}}
-@keyframes pop{from{transform:scale(0);opacity:0}}
+@keyframes pop{from{transform:scale(0);opacity:0}}@keyframes tilt{from{transform:rotate(-40deg);opacity:0}}
 @media(max-width:820px){.hero{align-items:flex-end;min-height:620px}.hero::before{background:linear-gradient(0deg,rgba(15,38,28,.96) 0%,rgba(15,38,28,.85) 45%,rgba(15,38,28,.2) 80%)}.hero h1{font-size:9.2vw}.hero img.bg{object-position:60% 20%}}
 @media(prefers-reduced-motion:reduce){.hero *,.hero img.bg{animation:none!important}}
 
@@ -207,7 +207,7 @@ footer a{text-decoration:none}
 footer a:hover{color:#fff}
 footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
 .legal{grid-column:1/-1;border-top:1px solid #2c5543;padding-top:22px;font-size:13px;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
-footer .logo{margin:0}footer .logo svg{border-radius:11px;box-shadow:0 0 0 1.5px #3f6e58}
+footer .logo{margin:0}
 .legal{flex-basis:100%}
 .mbar{display:none}
 @media(max-width:700px){.mbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:20;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px;border-radius:999px;background:var(--card);box-shadow:0 6px 24px rgba(0,0,0,.18)}
@@ -220,7 +220,7 @@ body{padding-bottom:84px}}
 
 <header><div class="wrap">
   <a class="logo" href="#top" aria-label="Massey Hill Pharmacy home">
-    <svg width="32" height="32" viewBox="0 0 38 38" aria-hidden="true"><defs><clipPath id="LC"><rect width="38" height="38" rx="11"/></clipPath></defs><g clip-path="url(#LC)"><rect width="38" height="38" fill="#173b2c"/><path d="M-2 30C8 18 30 18 40 30V40H-2z" fill="#8fd1b0"/></g><rect x="17" y="5.5" width="4" height="13" rx="1.2" fill="#fff"/><rect x="12.5" y="10" width="13" height="4" rx="1.2" fill="#fff"/></svg>
+    <svg width="36" height="36" viewBox="0 0 48 48" aria-hidden="true"><g><path d="M27.5 19.5 38.6 6.8" stroke="#1d5c40" stroke-width="3.6" stroke-linecap="round"/><circle cx="39.4" cy="5.9" r="3" fill="#1d5c40"/></g><g fill="#1d5c40"><path d="M5 17.5h38a1.5 1.5 0 0 1 1.5 1.5v1.2a1.5 1.5 0 0 1-1.5 1.5h-.6C41.3 31.2 34 36.5 24 36.5S6.7 31.2 5.6 21.7H5a1.5 1.5 0 0 1-1.5-1.5V19A1.5 1.5 0 0 1 5 17.5z"/><rect x="19" y="36" width="10" height="3"/><rect x="11.5" y="38.8" width="25" height="3.4" rx="1.5"/><g fill="none" stroke="#fff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M19.4 31.4V22.6h4.4a2.6 2.6 0 0 1 0 5.2h-4.4"/><path d="M22.6 27.8l6.6 5.4"/><path d="M29.4 28.2l-4.6 5"/></g></g></svg>
     <span class="wm"><b>Massey Hill</b><em>Pharmacy</em></span>
   </a>
   <nav aria-label="Main">
@@ -233,7 +233,7 @@ body{padding-bottom:84px}}
 <div class="hero">
   <img class="bg" src="img/hero.jpg" alt="A pharmacist counts tablets on a pill tray beside amber prescription bottles" width="1280" height="1024">
   <div class="wrap">
-    <p class="brand"><svg width="44" height="44" viewBox="0 0 38 38" aria-hidden="true"><defs><clipPath id="LC3"><rect width="44" height="44" rx="11"/></clipPath></defs><g clip-path="url(#LC3)"><rect width="44" height="44" fill="#173b2c"/><path class="hill" d="M-2 30C8 18 30 18 40 30V40H-2z" fill="#8fd1b0"/></g><g class="x"><rect x="17" y="5.5" width="4" height="13" rx="1.2" fill="#fff"/><rect x="12.5" y="10" width="13" height="4" rx="1.2" fill="#fff"/></g></svg><span>Massey Hill <em>Pharmacy</em></span></p>
+    <p class="brand"><svg width="52" height="52" viewBox="0 0 48 48" aria-hidden="true"><g class="pe"><path d="M27.5 19.5 38.6 6.8" stroke="#8fd1b0" stroke-width="3.6" stroke-linecap="round"/><circle cx="39.4" cy="5.9" r="3" fill="#8fd1b0"/></g><g class="bw" fill="#8fd1b0"><path d="M5 17.5h38a1.5 1.5 0 0 1 1.5 1.5v1.2a1.5 1.5 0 0 1-1.5 1.5h-.6C41.3 31.2 34 36.5 24 36.5S6.7 31.2 5.6 21.7H5a1.5 1.5 0 0 1-1.5-1.5V19A1.5 1.5 0 0 1 5 17.5z"/><rect x="19" y="36" width="10" height="3"/><rect x="11.5" y="38.8" width="25" height="3.4" rx="1.5"/><g fill="none" stroke="#1a3f2f" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M19.4 31.4V22.6h4.4a2.6 2.6 0 0 1 0 5.2h-4.4"/><path d="M22.6 27.8l6.6 5.4"/><path d="M29.4 28.2l-4.6 5"/></g></g></svg><span>Massey Hill <em>Pharmacy</em></span></p>
     <h1>Care, close to home.</h1>
     <div class="pills"><p class="now"><span class="dot" id="dot2"></span><span id="status2"></span></p><a class="now hol" id="hol1" href="#visit" hidden></a></div>
     <div class="ctas">
@@ -349,7 +349,7 @@ body{padding-bottom:84px}}
 </main>
 
 <footer><div class="wrap">
-  <a class="logo" href="#top" aria-label="Back to top"><svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true"><defs><clipPath id="LC2"><rect width="38" height="38" rx="11"/></clipPath></defs><g clip-path="url(#LC2)"><rect width="38" height="38" fill="#173b2c"/><path d="M-2 30C8 18 30 18 40 30V40H-2z" fill="#8fd1b0"/></g><rect x="17" y="5.5" width="4" height="13" rx="1.2" fill="#fff"/><rect x="12.5" y="10" width="13" height="4" rx="1.2" fill="#fff"/></svg><span class="wm"><b>Massey Hill</b><em>Pharmacy</em></span></a>
+  <a class="logo" href="#top" aria-label="Back to top"><svg width="42" height="42" viewBox="0 0 48 48" aria-hidden="true"><g><path d="M27.5 19.5 38.6 6.8" stroke="#8fd1b0" stroke-width="3.6" stroke-linecap="round"/><circle cx="39.4" cy="5.9" r="3" fill="#8fd1b0"/></g><g fill="#8fd1b0"><path d="M5 17.5h38a1.5 1.5 0 0 1 1.5 1.5v1.2a1.5 1.5 0 0 1-1.5 1.5h-.6C41.3 31.2 34 36.5 24 36.5S6.7 31.2 5.6 21.7H5a1.5 1.5 0 0 1-1.5-1.5V19A1.5 1.5 0 0 1 5 17.5z"/><rect x="19" y="36" width="10" height="3"/><rect x="11.5" y="38.8" width="25" height="3.4" rx="1.5"/><g fill="none" stroke="#173b2c" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M19.4 31.4V22.6h4.4a2.6 2.6 0 0 1 0 5.2h-4.4"/><path d="M22.6 27.8l6.6 5.4"/><path d="M29.4 28.2l-4.6 5"/></g></g></svg><span class="wm"><b>Massey Hill</b><em>Pharmacy</em></span></a>
   <p><a href="https://www.google.com/maps/search/?api=1&amp;query=1072+Southern+Ave+Fayetteville+NC+28306">1072 Southern Ave, Fayetteville, NC 28306</a><br><a href="tel:+19104840159">(910) 484-0159</a> · Fax (910) 484-3270</p>
   <a class="rate" href="https://share.google/XrDNqy5vq5am5KYAi"><span class="star">★</span> 4.4 on Google · 48 reviews</a>
   <div class="legal"><span>© <span id="yr"></span> Massey Hill Pharmacy</span><span>In an emergency, call 911.</span></div>
