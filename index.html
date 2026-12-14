@@ -154,11 +154,15 @@ section{padding-block:clamp(56px,8vw,100px)}
 form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
 form[hidden]{display:none}
 form .full{grid-column:1/-1}
-label{display:grid;gap:6px;font-size:14px;font-weight:500;color:var(--mute)}
+label{display:grid;gap:6px;min-width:0;font-size:14px;font-weight:500;color:var(--mute)}
 input,select,textarea{font:16px Figtree,system-ui,sans-serif;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;min-height:48px;width:100%}
 textarea{height:84px;resize:none}
 select{appearance:none;-webkit-appearance:none;padding-right:40px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%2353635b' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center}
 .calc select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23b9cbc1' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-color:#173b2c;background-repeat:no-repeat;background-position:right 16px center}
+input,select{height:48px;min-width:0;max-width:100%;display:block}
+input[type=date]{-webkit-appearance:none;appearance:none;line-height:22px;text-align:left}
+input[type=date]::-webkit-date-and-time-value{text-align:left;margin:0}
+input[type=date]::-webkit-calendar-picker-indicator{opacity:.6}
 input:focus,select:focus,textarea:focus{border-color:var(--green);outline:none}
 .note{font-size:13px;color:var(--mute)}
 .ok{grid-column:1/-1;background:var(--soft);border-radius:12px;padding:14px;font-size:15px}
@@ -213,6 +217,7 @@ footer .logo{margin:0}
 @media(max-width:700px){.mbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:20;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px;border-radius:999px;background:var(--card);box-shadow:0 6px 24px rgba(0,0,0,.18)}
 .mbar a{display:grid;place-items:center;min-height:48px;border-radius:999px;font-weight:600;text-decoration:none;border:1.5px solid var(--line)}
 .mbar a.go{background:var(--deep);color:#fff;border-color:var(--deep)}
+.mbar{transition:transform .25s,opacity .25s}.mbar.off{transform:translateY(130%);opacity:0;pointer-events:none}
 body{padding-bottom:84px}}
 </style>
 </head>
@@ -415,6 +420,11 @@ const calc=()=>{if(!cd.value){co.textContent='';return}
  co.innerHTML=n<=0?`Time to refill now. <b>Send a request now.</b>`:`Request your refill by <b>${ds}</b>, in ${n} day${n===1?'':'s'}.`};
 cd.addEventListener('input',calc);cs.addEventListener('change',calc);calc();
 document.getElementById('yr').textContent=new Date().getFullYear();
+{const bar=document.querySelector('.mbar'),rx=document.getElementById('refill');let inRx=false,foc=false;
+ const upd=()=>bar.classList.toggle('off',inRx||foc);
+ new IntersectionObserver(([e])=>{inRx=e.isIntersecting;upd()},{rootMargin:'-20% 0px -20% 0px'}).observe(rx);
+ document.addEventListener('focusin',e=>{if(e.target.matches('input,select,textarea')){foc=true;upd()}});
+ document.addEventListener('focusout',()=>{foc=false;upd()});}
 
 const tabs={refill:[document.getElementById('t-refill'),document.getElementById('f-refill')],transfer:[document.getElementById('t-transfer'),document.getElementById('f-transfer')],call:[document.getElementById('t-call'),document.getElementById('f-call')]};
 const show=k=>{for(const [n,[b,f]] of Object.entries(tabs)){b.setAttribute('aria-selected',n===k);f.hidden=n!==k}};
