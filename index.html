@@ -19,7 +19,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://masseyhillpharmacy.health/img/og.png">
 <link rel="canonical" href="https://masseyhillpharmacy.health/">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Pharmacy","name":"Massey Hill Pharmacy","url":"https://masseyhillpharmacy.health/","telephone":"+1-910-484-0159","faxNumber":"+1-910-484-3270","address":{"@type":"PostalAddress","streetAddress":"1072 Southern Ave","addressLocality":"Fayetteville","addressRegion":"NC","postalCode":"28306","addressCountry":"US"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"18:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"10:00","closes":"14:00"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Pharmacy","name":"Massey Hill Pharmacy","url":"https://masseyhillpharmacy.health/","telephone":"+1-910-484-0159","faxNumber":"+1-910-484-3270","address":{"@type":"PostalAddress","streetAddress":"1072 Southern Ave","addressLocality":"Fayetteville","addressRegion":"NC","postalCode":"28306","addressCountry":"US"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"18:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"10:00","closes":"14:00"}],"specialOpeningHoursSpecification":[{"@type":"OpeningHoursSpecification","validFrom":"2026-12-24","validThrough":"2026-12-24","opens":"09:00","closes":"16:00"},{"@type":"OpeningHoursSpecification","validFrom":"2026-12-25","validThrough":"2026-12-26","opens":"00:00","closes":"00:00"},{"@type":"OpeningHoursSpecification","validFrom":"2027-01-01","validThrough":"2027-01-01","opens":"00:00","closes":"00:00"}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -87,6 +87,7 @@ header .sm{display:none}@media(max-width:560px){header .btn{padding:0 18px;min-h
 .hero p.brand em{font-style:normal;font-weight:500;color:#8fd1b0}
 .hero p.brand svg{flex:none;border-radius:12px;box-shadow:0 0 0 1.5px rgba(255,255,255,.25)}
 .hero .now{display:inline-flex;align-items:center;font-size:15px;color:#d7e6dd;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);padding:6px 14px;border-radius:999px;margin:0 0 30px;backdrop-filter:blur(6px)}
+.hero .now.hol{color:#fff;text-decoration:none}.hero .now.hol[hidden]{display:none}.holn{margin:-6px 0 22px;font-size:14px;color:var(--mut,#5b6b63);line-height:1.5}.holn[hidden]{display:none}.holn b{color:inherit;font-weight:600}
 .hero .pills{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 30px}.hero .pills .now{margin:0}footer .rate{display:inline-flex;align-items:center;color:#fff;font-weight:500;border:1px solid #3f6e58;border-radius:999px;padding:8px 16px}footer .rate:hover{border-color:#8fd1b0}.star{color:var(--accent);margin-right:6px}
 .hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
 .hero .btn.pri{background:#fff;color:#173b2c}.hero .btn.pri:hover{background:#e6f2eb}
@@ -234,7 +235,7 @@ body{padding-bottom:84px}}
   <div class="wrap">
     <p class="brand"><svg width="44" height="44" viewBox="0 0 38 38" aria-hidden="true"><defs><clipPath id="LC3"><rect width="44" height="44" rx="11"/></clipPath></defs><g clip-path="url(#LC3)"><rect width="44" height="44" fill="#173b2c"/><path class="hill" d="M-2 30C8 18 30 18 40 30V40H-2z" fill="#8fd1b0"/></g><g class="x"><rect x="17" y="5.5" width="4" height="13" rx="1.2" fill="#fff"/><rect x="12.5" y="10" width="13" height="4" rx="1.2" fill="#fff"/></g></svg><span>Massey Hill <em>Pharmacy</em></span></p>
     <h1>Care, close to home.</h1>
-    <div class="pills"><p class="now"><span class="dot" id="dot2"></span><span id="status2"></span></p></div>
+    <div class="pills"><p class="now"><span class="dot" id="dot2"></span><span id="status2"></span></p><a class="now hol" id="hol1" href="#visit" hidden></a></div>
     <div class="ctas">
       <a class="btn pri" href="#refill">Refill a prescription</a>
       <a class="btn sec" href="#refill" data-tab="transfer">Transfer to us</a>
@@ -332,6 +333,7 @@ body{padding-bottom:84px}}
   <div class="info">
     <h2>Come see us.</h2>
     <table class="hours" aria-label="Store hours"><tbody id="hours"></tbody></table>
+    <p class="holn" id="hol2" hidden></p>
     <dl><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><dt>Address</dt><dd><a href="https://www.google.com/maps/search/?api=1&amp;query=1072+Southern+Ave+Fayetteville+NC+28306">1072 Southern Ave<br>Fayetteville, NC 28306</a></dd></dl>
     <div style="display:flex;flex-wrap:wrap;gap:24px">
       <dl><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><dt>Phone</dt><dd><a href="tel:+19104840159">(910) 484-0159</a></dd></dl>
@@ -383,14 +385,25 @@ const H=[['Sunday',null],['Monday',[9,18]],['Tuesday',[9,18]],['Wednesday',[9,18
 const fmt=h=>(h%12||12)+(h<12?' AM':' PM');
 const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/New_York'}));
 const day=now.getDay(),hr=now.getHours()+now.getMinutes()/60;
+// Holiday hours, by month-day. null = closed; {c:16} = closes early.
+const HOL={'12-24':{n:'Christmas Eve',c:16},'12-25':{n:'Christmas Day'},'12-26':{n:'the holiday'},'01-01':{n:"New Year's Day"}};
+const md=d=>String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const hoursOn=d=>{const b=H[d.getDay()][1],h=HOL[md(d)];if(!h)return b;if(!b||!h.c)return null;return [b[0],Math.min(b[1],h.c)]};
 const order=[1,2,3,4,5,6,0];
-document.getElementById('hours').innerHTML=order.map(i=>{const [n,h]=H[i];return `<tr class="${i===day?'today':''}"><td>${n}${i===day?' (today)':''}</td><td>${h?fmt(h[0])+' – '+fmt(h[1]):'Closed'}</td></tr>`}).join('');
-const t=H[day][1],open=t&&hr>=t[0]&&hr<t[1];
+document.getElementById('hours').innerHTML=order.map(i=>{const n=H[i][0],h=i===day?hoursOn(now):H[i][1];return `<tr class="${i===day?'today':''}"><td>${n}${i===day?' (today)':''}</td><td>${h?fmt(h[0])+' – '+fmt(h[1]):'Closed'}</td></tr>`}).join('');
+const t=hoursOn(now),open=t&&hr>=t[0]&&hr<t[1],hol=HOL[md(now)];
 
 let msg;
-if(open)msg=`Open now · until ${fmt(t[1])} today`;
-else{let d=day,k=0;do{d=(d+1)%7;k++}while(!H[d][1]);
- if(t&&hr<t[0]){msg=`Closed · opens ${fmt(t[0])} today`}else msg=`Closed · opens ${fmt(H[d][1][0])} ${k===1?'tomorrow':H[d][0]}`;}
+if(open)msg=`Open now · until ${fmt(t[1])} today`+(hol?` (${hol.n})`:'');
+else if(t&&hr<t[0])msg=`Closed · opens ${fmt(t[0])} today`;
+else{const d=new Date(now);let k=0,h;do{d.setDate(d.getDate()+1);k++;h=hoursOn(d)}while(!h&&k<14);
+ msg=(hol&&!t?`Closed for ${hol.n} · `:'Closed · ')+`opens ${fmt(h[0])} ${k===1?'tomorrow':H[d.getDay()][0]}`;}
+// Holiday notice: shown Dec 10 to Jan 1
+{const m=now.getMonth()+1,dd=now.getDate();
+ if((m===12&&dd>=10)||(m===1&&dd<=1)){
+  const a=document.getElementById('hol1'),b=document.getElementById('hol2');
+  a.textContent='Holiday hours';a.hidden=false;
+  b.innerHTML='<b>Holiday hours:</b> Christmas Eve, close at 4 PM. Closed Dec 25, Dec 26 and Jan 1.';b.hidden=false;}}
 document.getElementById('status2').textContent=msg;document.getElementById('dot2').classList.toggle('on',!!open);
 const cd=document.getElementById('c-date'),cs=document.getElementById('c-days'),co=document.getElementById('c-out');
 const pad=n=>String(n).padStart(2,'0'),loc=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
